@@ -1,0 +1,38 @@
+# LoSpace Admin App Development Task List
+
+- [ ] **Project Setup**
+    - [ ] Create new Flutter project `lospace_admin`
+    - [ ] Set up project structure (features, core, config)
+    - [ ] Configure Theme (Black & Neon Green #BCFF00)
+    - [ ] Setup Firebase (Dependencies & Config)
+
+- [ ] **Data Layer**
+    - [ ] Port [Space](file:///z:/Prototype/flutter_application_1/lib/src/features/home/domain/space.dart#3-66) and related models from User App
+    - [ ] Create `Issues` / `Tickets` model
+    - [ ] Create `Bookings` model (if not in Space)
+    - [ ] Implement Repositories (Auth, Spaces, Bookings, Tickets)
+
+- [ ] **UI Implementation**
+    - [ ] **Home Screen**
+        - [ ] Toggle Live/Unlive status
+        - [ ] Capacity view (Total vs Filled)
+        - [ ] User list (currently in space)
+    - [ ] **Bookings Screen**
+        - [ ] List of bookings
+        - [ ] User profiles in bookings
+    - [ ] **Profile Screen**
+        - [ ] Display LoSpace info (Name, Photos, Features, Map)
+        - [ ] Edit functionality (except ratings)
+        - [ ] Read-only Ratings & Reviews
+    - [ ] **Tickets Screen**
+        - [ ] List of issues
+        - [ ] Status update logic (Working on it, Fixed, Can't help)
+        - [ ] View past issues
+
+- [ ] **Integration & Wiring**
+    - [ ] Connect UI to Logic/Repositories
+    - [ ] Implement simple state management (Provider or Riverpod?) -> *Standardizing on what's in the other app or simple Provider*
+
+- [ ] **Verification**
+    - [ ] Manual walkthrough of all features
+    - [ ] Verify theme consistency

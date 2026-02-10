@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"lospace-app","appId":"1:403351064288:android:b3141cd307d41405b54a85","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"lospace-app","configurations":{"android":"1:403351064288:android:b3141cd307d41405b54a85","ios":"1:403351064288:ios:bf85f1a9c14be14db54a85"}}}}}}

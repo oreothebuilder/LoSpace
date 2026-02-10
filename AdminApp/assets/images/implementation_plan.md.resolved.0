@@ -1,0 +1,67 @@
+# LoSpace Admin App Implementation Plan
+
+## Goal Description
+Create a new Flutter application `lospace_admin` for LoSpace owners to manage their spaces.
+Features include:
+- Home: Live/Unlive toggle, Capacity tracking, User list.
+- Bookings: View all bookings + user profiles.
+- Profile: View/Edit Space info (except ratings), View Reviews.
+- Tickets: Manage user issues with status updates.
+
+Theme: **Black** background with **Neon Green (#BCFF00)** accents.
+
+## User Review Required
+- **Firebase Config**: I will assume I can reuse the `firebase_options.dart` or configuration from the existing `flutter_application_1` if available, or I will create placeholders.
+- **Data Models**: I will base the data models on the existing `flutter_application_1` to ensure compatibility.
+
+## Proposed Changes
+
+### 1. Project Initialization
+- Create a new Flutter project in `z:/Prototype/lospace_admin`.
+- Add dependencies: `firebase_core`, `cloud_firestore`, `firebase_auth`, `provider` (or `flutter_riverpod`), `google_maps_flutter` (for map view).
+
+### 2. Core & Theme
+- **ThemeData**:
+    - `scaffoldBackgroundColor`: Colors.black
+    - `primaryColor`: Color(0xFFBCFF00)
+    - TextStyles to use white/neon green.
+
+### 3. Data Layer (Models & Repositories)
+- **Models**:
+    - [Space](file:///z:/Prototype/flutter_application_1/lib/src/features/home/domain/space.dart#3-66): Reuse existing structure (id, name, photos, features, location, rating, capacity, filledSeats).
+    - `Booking`: user reference, time, status.
+    - `Ticket`: user reference, issue description, status (open, working, resolved, closed), timestamp.
+    - `User`: Basic profile info.
+- **Repositories**:
+    - `SpaceRepository`: fetch/update space details.
+    - `BookingRepository`: fetch bookings.
+    - `TicketRepository`: fetch/update tickets.
+
+### 4. UI Components & Features
+
+#### Home Screen
+- **Live Toggle**: Switch to update `isLive` status in Firestore.
+- **Capacity Indicator**: Progress bar or text showing `filled / total`.
+- **User List**: Collection stream of users currently checked in.
+
+#### Bookings Screen
+- ListView of bookings.
+- Tap to view User Profile.
+
+#### Profile Screen (Owner's Space)
+- Forms to edit Name, Description, Features.
+- Image picker for Photos (mock implementation if storage not ready).
+- Map widget to show location.
+- Ratings summary (read-only).
+
+#### Tickets Screen
+- ListView of tickets.
+- Dropdown/Buttons to change status: "Working on it", "Fixed", "Can't help".
+
+## Verification Plan
+
+### Manual Verification
+- **Run the app**: `flutter run -d chrome` (or emulator).
+- **Home**: Toggle "Live", check if status persists (simulated). Update capacity.
+- **Profile**: Edit text fields, save, and verify updates locally (or in Firestore).
+- **Tickets**: Create a dummy ticket in DB, change its status in App, verify change.

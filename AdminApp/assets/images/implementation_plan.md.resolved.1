@@ -1,0 +1,36 @@
+# LoSpace Admin App Implementation Plan
+
+## Goal Description
+Build the LoSpace Admin App in `z:\Prototype\flutter_application_2`.
+Theme: Black background, Neon Green (#BCFF00) accents.
+
+## User Review Required
+- **Directory**: Confirming usage of `flutter_application_2`.
+- **Firebase**: Assuming existing config can be reused/mocked until provided.
+
+## Proposed Changes
+
+### 1. Project Setup
+- **Directory**: `z:\Prototype\flutter_application_2`
+- **Dependencies**: `firebase_core`, `cloud_firestore`, `firebase_auth`, `provider`, `google_maps_flutter`, `intl`.
+- **Theme**: `scaffoldBackgroundColor: Colors.black`, `primaryColor: Color(0xFFBCFF00)`.
+
+### 2. Data Layer
+- **Models**:
+    - [Space](file:///z:/Prototype/flutter_application_1/lib/src/features/home/domain/space.dart#3-66) (from user app)
+    - `Booking` (new)
+    - `Ticket` (new)
+    - `AppUser` (user profile)
+- **Repositories**: `SpaceRepository`, `BookingRepository`, `TicketRepository`.
+
+### 3. UI Features
+- **Home**: Dashboard with Live toggle and Capacity stats.
+- **Bookings**: List view of bookings.
+- **Profile**: Space editor (Photos, Features, etc.) + Read-only ratings.
+- **Tickets**: Issue tracker with status updates.
+
+## Verification
+- Build and run on Chrome/Emulator.
+- Verify Theme.
+- Test "Live" toggle persistence.
+- Test Form inputs on Profile.

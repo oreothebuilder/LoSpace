@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "731385981882",
+    "project_id": "lospace-final-app",
+    "storage_bucket": "lospace-final-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731385981882:android:11ca52b56b45204acd0b83",
+        "android_client_info": {
+          "package_name": "com.lospace.lospace_user_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731385981882-psb1t9j1noc964vqqqhtj8108qjgou0n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lospace.lospace_user_app",
+            "certificate_hash": "285fedca849692f678506264170314bf30451fb4"
+          }
+        },
+        {
+          "client_id": "731385981882-bsi0ea4r8ianchjc6g43pr6psf63o5ma.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz6YsQJ-Uqrdq7gUuxqvEu3e5CYTLrIpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731385981882-bsi0ea4r8ianchjc6g43pr6psf63o5ma.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "731385981882-v3a3mmf8gb71hgtnshnq06qa4h6qeheu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.lospace.lospaceUserApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
